@@ -1,0 +1,12 @@
+# Claude Code local config (dev-server launch config, session settings)
+.claude/
+
+# Editors
+.vscode/
+.idea/
+*.swp
+
+# OS cruft
+.DS_Store
+Thumbs.db
+desktop.ini
